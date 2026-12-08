@@ -14,14 +14,7 @@ export default function DetailRightSection({ product }: { product: ProductView }
         <p className='mb-4 text-[48px] font-bold text-[#0F131A]'>{product.name}</p>
         <p className='mb-3 text-[22px] font-medium text-[#0F131A]'>{product.shortDescription}</p>
         <p className='mb-7 text-[17px] text-[#616B7A]'>{product.description}</p>
-        {priceLabel && (
-          <div className='flex items-baseline gap-1'>
-            <p className='text-[36px] font-bold text-[#0F131A]'>{priceLabel}</p>
-            {product.priceDisplayStatus === 'DISPLAY' && (
-              <p className='text-[18px] text-[#808080]'>(VAT 포함)</p>
-            )}
-          </div>
-        )}
+        {priceLabel && <div className='flex items-baseline gap-1'></div>}
       </div>
       <div className='flex flex-col gap-4'>
         <div className='flex flex-col gap-1'>

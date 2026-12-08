@@ -45,13 +45,13 @@ export default function ProductCard({
               <p className='text-[15px] text-[#616B7A]'>{description}</p>
             </div>
             <div className='mb-3 flex items-center justify-between py-2.25'>
-              <p className='text-[16px] font-bold text-[#0F131A]'>{priceLabel}</p>
+              <div></div>
               <ShowButton id={id} variant={variant} />
             </div>
           </div>
         </div>
       ) : (
-        <div className='flex h-130 max-w-md flex-col gap-3.5 rounded-md border border-gray-300 bg-[#FFFFFF] px-5.75 pt-6'>
+        <div className='flex h-120 max-w-md flex-col gap-3.5 rounded-md border border-gray-300 bg-[#FFFFFF] px-5.75 pt-6'>
           <div className='flex h-60 w-full items-center justify-center rounded-lg bg-[#F6F8FA]'>
             {image && (
               <Image
@@ -66,11 +66,9 @@ export default function ProductCard({
           <div className='flex flex-col gap-3.5'>
             <div className='flex flex-col gap-1'>
               <p className='text-[24px] text-[#0F131A]'>{name}</p>
-              <p className='text-[16px] text-[#616B7A]'>{description}</p>
+              <p className='h-10 text-[16px] text-[#616B7A]'>{description}</p>
             </div>
-            <div className='flex h-12 items-center'>
-              <p className='text-[28px] font-bold'>{priceLabel}</p>
-            </div>
+            <div></div>
             <div className='flex items-center justify-between'>
               <AccessChip methods={accessMethods} variant='card' />
               <ShowButton id={id} />
